@@ -36,6 +36,8 @@ Save the JSON to somewhere you like, then open Registry Editor, navigate to `HKE
 
 ![image](https://user-images.githubusercontent.com/4507647/177987372-e68e7c1a-72f0-4148-9f0a-88cedda87ad3.png)
 
+(I only have access to a Japanese Windows box, where the Yen ￥ symbols you see are actually backslashes `\`. I can replace this if anyone's willing to contribute a screenshot from an English system.)
+
 ## Configuration
 
 External Editor Revived must be configured first, since the default settings don't work out of the box under Windows.
