@@ -42,3 +42,5 @@ In Thunderbird, navigate to Add-ons and Themes -> Extensions, click on the wrenc
 
 - Shell: `C:\cygwin64\bin\bash.exe`
 - Command template: `C:/cygwin64/bin/mintty.exe --hold never --window normal --exec C:/cygwin64/bin/vim.exe /path/to/temp.eml`
+
+![image](https://user-images.githubusercontent.com/4507647/177987567-beb074e9-53e7-45d6-bc34-3527c266d493.png)
