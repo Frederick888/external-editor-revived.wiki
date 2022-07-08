@@ -1,7 +1,7 @@
 # Installation and Configuration
 
 - [Linux](./Linux)
-- macOS
+- [macOS](./macOS)
 - Windows
 
 # Screenshots
