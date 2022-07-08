@@ -1,6 +1,6 @@
 # Installation and Configuration
 
-- Linux
+- [Linux](./Linux)
 - macOS
 - Windows
 
