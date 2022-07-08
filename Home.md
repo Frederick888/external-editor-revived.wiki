@@ -2,7 +2,7 @@
 
 - [Linux](./Linux)
 - [macOS](./macOS)
-- Windows
+- [Windows](./Windows)
 - [From source code](./Source-Installation)
 
 # Tips and Troubleshooting
