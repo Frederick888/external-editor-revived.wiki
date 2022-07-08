@@ -4,8 +4,6 @@
 - [macOS](./macOS)
 - Windows
 
-# Screenshots
-
 # Tips and Troubleshooting
 
 ## Editing emails
@@ -52,3 +50,8 @@ Tools -> Developer Tools -> Error Console.
 You need to reload the extension for it to pick up the latest messaging host binary.
 
 Alternatively just restart Thunderbird.
+
+# Screenshots
+
+![image](https://user-images.githubusercontent.com/4507647/177974382-29b1068b-d46b-41a9-9434-ae8bd6e02bec.png)
+![image](https://user-images.githubusercontent.com/4507647/177974613-12b2aac0-eb5c-4426-af71-882bd9caf15d.png)
