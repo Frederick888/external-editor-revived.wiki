@@ -55,3 +55,4 @@ Alternatively just restart Thunderbird.
 
 ![image](https://user-images.githubusercontent.com/4507647/177974382-29b1068b-d46b-41a9-9434-ae8bd6e02bec.png)
 ![image](https://user-images.githubusercontent.com/4507647/177974613-12b2aac0-eb5c-4426-af71-882bd9caf15d.png)
+![image](https://user-images.githubusercontent.com/4507647/177974899-c6494825-c3b9-4499-9ef2-cf4bb2c1fbbc.png)
