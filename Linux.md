@@ -2,7 +2,9 @@
 
 ## Installing the MailExtension
 
-You can find the latest releases at [Releases](https://github.com/Frederick888/external-editor-revived/releases).
+External Editor Revived is available from https://addons.thunderbird.net/en-GB/thunderbird/addon/external-editor-revived/.
+
+Alternatively you can find the latest releases at [Releases](https://github.com/Frederick888/external-editor-revived/releases).
 
 Download the `external-editor-revived.xpi` file and in Thunderbird, navigate to Add-ons and Themes -> Extensions, click on the gear icon in the top-right corner, then choose Install Add-on From File.
 
