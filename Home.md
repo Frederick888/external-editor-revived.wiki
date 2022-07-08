@@ -2,7 +2,7 @@
 
 Both the extension and the native messaging host need to be installed for it to work.
 
-You can install the extension from [addons.thunderbird.net](https://addons.thunderbird.net/en-GB/thunderbird/addon/external-editor-revived/) and the messaging host from [Releases](https://github.com/Frederick888/external-editor-revived/releases); or both of them from [Releases](https://github.com/Frederick888/external-editor-revived/releases). You'll need to download the messaging host again manually when the extension updates.
+You can install the extension from [addons.thunderbird.net](https://addons.thunderbird.net/en-GB/thunderbird/addon/external-editor-revived/) and the messaging host from [Releases](https://github.com/Frederick888/external-editor-revived/releases); or both of them from [Releases](https://github.com/Frederick888/external-editor-revived/releases) (the extension won't auto-update in this case). You'll need to download the messaging host again manually when the extension updates.
 
 Read platform-specific pages below for details.
 
