@@ -3,13 +3,13 @@
 ## Installing the MailExtension
 External Editor Revived is available from https://addons.thunderbird.net/en-GB/thunderbird/addon/external-editor-revived/.
 
-Alternatively you can find the latest releases at [Releases](https://github.com/Frederick888/external-editor-revived/releases).
+Alternatively you can find the latest releases at [Releases](https://github.com/Frederick888/external-editor-revived/releases) (it won't auto-update if you download here).
 
-Download the `external-editor-revived.xpi` file and in Thunderbird, navigate to Add-ons and Themes -> Extensions, click on the gear icon in the top-right corner, then choose Install Add-on From File.
+Download the `external-editor-revived-vX.Y.Z.xpi` file and in Thunderbird, navigate to Add-ons and Themes -> Extensions, click on the gear icon in the top-right corner, then choose Install Add-on From File.
 
 ## Installing the Native Messaging Host
 
-Download `macos-latest-native-messaging-host.zip` from [Releases](https://github.com/Frederick888/external-editor-revived/releases). Unzip it and `chmod +x external-editor-revived`.
+Download `macos-latest-native-messaging-host-vX.Y.Z.zip` from [Releases](https://github.com/Frederick888/external-editor-revived/releases). Unzip it and `chmod +x external-editor-revived`.
 
 Execute the binary and you'll see something like:
 ```
