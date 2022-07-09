@@ -4,9 +4,9 @@
 
 External Editor Revived is available from https://addons.thunderbird.net/en-GB/thunderbird/addon/external-editor-revived/.
 
-Alternatively you can find the latest releases at [Releases](https://github.com/Frederick888/external-editor-revived/releases).
+Alternatively you can find the latest releases at [Releases](https://github.com/Frederick888/external-editor-revived/releases) (it won't auto-update if you download here).
 
-Download the `external-editor-revived.xpi` file and in Thunderbird, navigate to Add-ons and Themes -> Extensions, click on the gear icon in the top-right corner, then choose Install Add-on From File.
+Download the `external-editor-revived-vX.Y.Z.xpi` file and in Thunderbird, navigate to Add-ons and Themes -> Extensions, click on the gear icon in the top-right corner, then choose Install Add-on From File.
 
 ## Installing the Native Messaging Host
 
@@ -14,7 +14,7 @@ First you'll still need a UNIX shell and a terminal for most things to work.
 
 In this example we'll use [Cygwin](https://www.cygwin.com/). Cygwin ships a copy of Bash and [Mintty](https://mintty.github.io/) by default.
 
-After your Cygwin is all set, download `windows-latest-native-messaging-host.zip` from [Releases](https://github.com/Frederick888/external-editor-revived/releases). Unzip it and in Mintty `chmod +x external-editor-revived`.
+After your Cygwin is all set, download `windows-latest-native-messaging-host-vX.Y.Z.zip` from [Releases](https://github.com/Frederick888/external-editor-revived/releases). Unzip it and in Mintty `chmod +x external-editor-revived`.
 
 Execute the binary and you'll see something like:
 ```
