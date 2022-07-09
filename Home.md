@@ -50,7 +50,7 @@ For more details, see: http://kb.mozillazine.org/Plain_text_e-mail_%28Thunderbir
 
 ### Where can I find logs?
 
-Tools -> Developer Tools -> Error Console.
+Tools -> Developer Tools -> Error Console. Note you need to open Error Console first to see all logs.
 
 ### I updated the MailExtension and the messaging host and it's now complaining 'version mismatch'
 
