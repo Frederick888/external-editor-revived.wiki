@@ -34,9 +34,11 @@ You can add or remove headers yourself. External Editor Revived recognises the f
 - `Reply-To`
 - `X-ExtEditorR-Send-On-Save`
 
-## Send on Save
+## Send on Exit
 
-If you use `X-ExtEditorR-Send-On-Save: true` header in your email, External Editor Revived will try sending it out immediately after the editor process exits.
+If you use `X-ExtEditorR-Send-On-Exit: true` header in your email, External Editor Revived will try sending it out immediately after the editor process exits.
+
+(Previously called 'Send on Save'.)
 
 ## Plain text emails
 
