@@ -23,7 +23,7 @@ Header2: bar
 Body
 ```
 
-***NB*** The blank line above body is mandatory.
+***NB*** The blank line above body is mandatory. And there must be _no_ blank lines in-between headers.
 
 You can add or remove headers yourself. External Editor Revived recognises the following headers:
 
