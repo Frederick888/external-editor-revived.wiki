@@ -48,6 +48,13 @@ Navigate to Account Settings -> Composition & Addressing, then uncheck Compose m
 
 For more details, see: http://kb.mozillazine.org/Plain_text_e-mail_%28Thunderbird%29.
 
+## Advanced usage
+
+- [Tmux and External Editor Revived](https://github.com/Frederick888/external-editor-revived/discussions/31)
+- [Template engines and External Editor Revived](https://github.com/Frederick888/external-editor-revived/discussions/32)
+
+Feel free to post your custom setup to [Discussions](https://github.com/Frederick888/external-editor-revived/discussions) as well!
+
 ## Troubleshooting
 
 ### Where can I find logs?
