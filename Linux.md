@@ -2,7 +2,7 @@
 
 Arch Linux: https://aur.archlinux.org/packages/external-editor-revived. Jump to [Configuration](#configuration).
 
-Others: Please read instructions below
+Others: Please read instructions below.
 
 ## Installing the MailExtension
 
