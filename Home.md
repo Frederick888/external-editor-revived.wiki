@@ -7,9 +7,9 @@ You can install the extension from [addons.thunderbird.net](https://addons.thund
 Read platform-specific pages below for details.
 
 - [Linux](./Linux)
-- [macOS](./macOS)
+- [macOS (Intel)](./macOS)
 - [Windows](./Windows)
-- [From source code](./Source-Installation)
+- [From source code](./Source-Installation) (Apple M1 users need to compile the messaging host from source)
 
 # Tips and Troubleshooting
 
