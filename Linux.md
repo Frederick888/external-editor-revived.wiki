@@ -1,5 +1,9 @@
 # Installation
 
+Arch Linux: https://aur.archlinux.org/packages/external-editor-revived. Jump to [Configuration](#configuration).
+
+Others: Please read instructions below
+
 ## Installing the MailExtension
 
 External Editor Revived is available from https://addons.thunderbird.net/en-GB/thunderbird/addon/external-editor-revived/.
