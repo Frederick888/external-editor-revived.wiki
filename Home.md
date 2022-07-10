@@ -34,6 +34,10 @@ You can add or remove headers yourself. External Editor Revived recognises the f
 - `Reply-To`
 - `X-ExtEditorR-Send-On-Save`
 
+## Keyboard Shortcut
+
+Ctrl-E (Command-E under macOS) in email composing window.
+
 ## Send on Exit
 
 If you use `X-ExtEditorR-Send-On-Exit: true` header in your email, External Editor Revived will try sending it out immediately after the editor process exits.
