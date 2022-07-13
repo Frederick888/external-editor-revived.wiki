@@ -9,7 +9,7 @@ Read platform-specific pages below for details.
 - [Linux](./Linux)
 - [macOS (Intel)](./macOS)
 - [Windows](./Windows)
-- [From source code](./Source-Installation) (Apple M1 users need to compile the messaging host from source)
+- [From source code](./Source-Installation) (Apple M1 users need to compile the messaging host from source to use without Rosetta)
 
 # Tips and Troubleshooting
 
@@ -37,6 +37,8 @@ You can add or remove headers yourself. External Editor Revived recognises the f
 ## Keyboard Shortcut
 
 Ctrl-E (Command-E under macOS) in email composing window.
+
+***WARNING*** Do NOT clear this shortcut under macOS via Manage Extension Shortcuts. You may not be able to change it back. If you already did, re-install the extension.
 
 ## Send on Exit
 
