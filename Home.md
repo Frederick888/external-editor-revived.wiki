@@ -38,7 +38,7 @@ You can add or remove headers yourself. External Editor Revived recognises the f
 
 Ctrl-E (Command-E under macOS) in email composing window.
 
-***WARNING*** Do NOT clear this shortcut under macOS via Manage Extension Shortcuts. You may not be able to change it back. If you already did, re-install the extension.
+***WARNING*** Do NOT change this shortcut under macOS via Manage Extension Shortcuts. You may not be able to change it back. If you already did, re-install the extension.
 
 ## Send on Exit
 
