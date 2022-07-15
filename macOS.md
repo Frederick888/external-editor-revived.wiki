@@ -17,7 +17,7 @@ xattr -c ./external-editor-revived
 chmod +x ./external-editor-revived
 ```
 
-Execute the binary and you'll see something like:
+Execute the binary and you'll see something like (if you still see 'terminated by signal SIGKILL (Forced quit)', try starting the program once via right-click Open):
 ```
 Please create 'external_editor_revived.json' manifest file with the JSON below.
 Consult https://wiki.mozilla.org/WebExtensions/Native_Messaging for its location.
