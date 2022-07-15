@@ -38,12 +38,12 @@ You can add or remove headers yourself. External Editor Revived recognises the f
 - `Reply-To`
 - `X-ExtEditorR-Send-On-Save`
 
-## Toolbar Buttons
+## Toolbar buttons
 
 - Main window: click to create a new email, shift-click to enable send-on-exit by default
 - Composing window: click to edit current email, shift-click to enable send-on-exit by default
 
-## Keyboard Shortcuts
+## Keyboard shortcuts
 
 You can view and customise shortcuts at Add-ons Manager -> Extensions -> gear button -> Manage Extension Shortcuts.
 
