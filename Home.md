@@ -89,6 +89,8 @@ Feel free to post your custom setup to [Discussions](https://github.com/Frederic
 
 Tools -> Developer Tools -> Error Console. Note you need to open Error Console first to see all logs.
 
+You can also start Thunderbird with `thunderbird --jsconsole`, and it'll open Error Console immediately upon start.
+
 ### I updated the MailExtension and the messaging host and it's now complaining 'version mismatch'
 
 You need to reload the extension for it to pick up the latest messaging host binary.
