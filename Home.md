@@ -11,9 +11,9 @@ You can install the extension from [addons.thunderbird.net](https://addons.thund
 Read platform-specific pages below for details.
 
 - [Linux](./Linux)
-- [macOS (Intel)](./macOS)
+- [macOS](./macOS)
 - [Windows](./Windows)
-- [From source code](./Source-Installation) (Apple M1 users need to compile the messaging host from source to use without Rosetta)
+- [From source code](./Source-Installation)
 
 # Tips and Troubleshooting
 
@@ -38,11 +38,24 @@ You can add or remove headers yourself. External Editor Revived recognises the f
 - `Reply-To`
 - `X-ExtEditorR-Send-On-Save`
 
-## Keyboard Shortcut
+## Keyboard Shortcuts
 
-Ctrl-E (Command-E under macOS) in email composing window.
+You can view and customise shortcuts at Add-ons Manager -> Extensions -> gear button -> Manage Extension Shortcuts.
 
-***WARNING*** Do NOT change this shortcut under macOS via Manage Extension Shortcuts. You may not be able to change it back. If you already did, re-install the extension.
+List of supported commands:
+
+- Create a new message
+- Create a new message with Send-On-Exit
+- Edit current message (Ctrl-E on Linux/Windows, Command-E on macOS)*
+- Edit current message with Send-On-Exit (Ctrl-Shift-E on Linux/Windows, Command-Shift-E on macOS)*
+- Reply to sender
+- Reply to sender with Send-On-Exit
+- Reply to all
+- Reply to all with Send-On-Exit
+- Reply to list
+- Reply to list with Send-On-Exit
+
+* If you have trouble resetting them to default under macOS, re-install the extension.
 
 ## Send on Exit
 
