@@ -89,7 +89,7 @@ Feel free to post your custom setup to [Discussions](https://github.com/Frederic
 
 Since Thunderbird no longer supports XUL extensions, it's not possible to launch external program directly with an extension alone.
 
-External Editor Revived uses a companion [native messaging](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Native_messaging) host which launches editors externally instead. Thunderbird starts the messaging host, sends all the info over to the messaging host via stdio, and waits for responses to update emails accordingly.
+External Editor Revived uses a companion [native messaging](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Native_messaging) host which launches editors externally instead. Thunderbird starts the messaging host, sends all the info over to it via stdio, and waits for responses to update emails accordingly.
 
 ### Why does External Editor Revived require these permissions?
 
