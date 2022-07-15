@@ -107,7 +107,7 @@ You need to reload the extension for it to pick up the latest messaging host bin
 Alternatively just restart Thunderbird.
 
 # Screenshots
-![main window](https://user-images.githubusercontent.com/4507647/179193160-987929bc-2f69-45a1-bb6d-bf3d30fd23db.png)
+![main window](https://user-images.githubusercontent.com/4507647/179195964-addc6280-454e-4f81-a0af-3975550cb8fe.png)
 ![composing window](https://user-images.githubusercontent.com/4507647/177974382-29b1068b-d46b-41a9-9434-ae8bd6e02bec.png)
 ![neovim](https://user-images.githubusercontent.com/4507647/177974613-12b2aac0-eb5c-4426-af71-882bd9caf15d.png)
 ![options](https://user-images.githubusercontent.com/4507647/179193021-a9a273a0-81a4-49e6-a811-045df0a7c798.png)
