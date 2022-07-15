@@ -1,3 +1,7 @@
+# v0.3.0 wiki WIP
+
+View wiki for v0.2.0 [here](https://github.com/Frederick888/external-editor-revived/wiki/Home/80d2232b71d6aea1a13df3de3136f393715bbfe5)
+
 # Installation and Configuration
 
 Both the extension and the native messaging host need to be installed for it to work.
