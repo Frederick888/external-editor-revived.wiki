@@ -38,6 +38,11 @@ You can add or remove headers yourself. External Editor Revived recognises the f
 - `Reply-To`
 - `X-ExtEditorR-Send-On-Save`
 
+## Toolbar Buttons
+
+- Main UI: click to create a new email, shift-click to enable send-on-exit by default
+- Composing UI: click to edit current email, shift-click to enable send-on-exit by default
+
 ## Keyboard Shortcuts
 
 You can view and customise shortcuts at Add-ons Manager -> Extensions -> gear button -> Manage Extension Shortcuts.
@@ -55,7 +60,7 @@ List of supported commands:
 - Reply to list
 - Reply to list with Send-On-Exit
 
-* If you have trouble resetting them to default under macOS, re-install the extension.
+\* If you have trouble resetting them to default under macOS, re-install the extension.
 
 ## Send on Exit
 
