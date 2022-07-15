@@ -40,8 +40,8 @@ You can add or remove headers yourself. External Editor Revived recognises the f
 
 ## Toolbar Buttons
 
-- Main UI: click to create a new email, shift-click to enable send-on-exit by default
-- Composing UI: click to edit current email, shift-click to enable send-on-exit by default
+- Main window: click to create a new email, shift-click to enable send-on-exit by default
+- Composing window: click to edit current email, shift-click to enable send-on-exit by default
 
 ## Keyboard Shortcuts
 
