@@ -83,7 +83,15 @@ For more details, see: http://kb.mozillazine.org/Plain_text_e-mail_%28Thunderbir
 
 Feel free to post your custom setup to [Discussions](https://github.com/Frederick888/external-editor-revived/discussions) as well!
 
-## Why does External Editor Revived require these permissions?
+## FAQs
+
+### How does External Editor Revived work?
+
+Since Thunderbird no longer supports XUL extensions, it's not possible to launch external program directly with an extension alone.
+
+External Editor Revived uses a companion [native messaging](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Native_messaging) host which launches editors externally instead. Thunderbird starts the messaging host, sends all the info over to the messaging host via stdio, and waits for responses to update emails accordingly.
+
+### Why does External Editor Revived require these permissions?
 
 - Exchange messages with programs other than Thunderbird (`nativeMessaging`): To talk to the messaging host, which launches external editors
 - Read and modify your messages as you compose and send them (`compose`): To edit current email in composing window
