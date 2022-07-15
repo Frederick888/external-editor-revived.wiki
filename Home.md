@@ -15,7 +15,7 @@ Read platform-specific pages below for details.
 - [Windows](./Windows)
 - [From source code](./Source-Installation)
 
-# Tips and Troubleshooting
+# Tips, FAQ, and Troubleshooting
 
 ## Editing emails
 
@@ -82,6 +82,15 @@ For more details, see: http://kb.mozillazine.org/Plain_text_e-mail_%28Thunderbir
 - [Template engines and External Editor Revived](https://github.com/Frederick888/external-editor-revived/discussions/32)
 
 Feel free to post your custom setup to [Discussions](https://github.com/Frederick888/external-editor-revived/discussions) as well!
+
+## Why does External Editor Revived require these permissions?
+
+- Exchange messages with programs other than Thunderbird (`nativeMessaging`): To talk to the messaging host, which launches external editors
+- Read and modify your messages as you compose and send them (`compose`): To edit current email in composing window
+- Send composed email messages on your behalf (`compose.send`): To support Send-On-Exit
+- Read your email messages and mark or tag them (`messagesRead`): To reply to emails which needs messages IDs
+- Display notifications to you (`notifications`): To notify users of warnings and errors
+- `storage`: To store configurations
 
 ## Troubleshooting
 
