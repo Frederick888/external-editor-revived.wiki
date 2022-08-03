@@ -113,7 +113,7 @@ Alternatively just restart Thunderbird.
 
 # Screenshots
 ![main window](https://user-images.githubusercontent.com/4507647/179195964-addc6280-454e-4f81-a0af-3975550cb8fe.png)
-![composing window](https://user-images.githubusercontent.com/4507647/177974382-29b1068b-d46b-41a9-9434-ae8bd6e02bec.png)
+![composing window](https://user-images.githubusercontent.com/4507647/182628774-b08f30ea-4e76-4403-94d3-cefd181fe6f8.png)
 ![neovim](https://user-images.githubusercontent.com/4507647/177974613-12b2aac0-eb5c-4426-af71-882bd9caf15d.png)
 ![options](https://user-images.githubusercontent.com/4507647/179193021-a9a273a0-81a4-49e6-a811-045df0a7c798.png)
 ![shortcuts](https://user-images.githubusercontent.com/4507647/179193460-17f4546d-663b-414f-a36d-1e34b20ef4da.png)
