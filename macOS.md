@@ -20,8 +20,8 @@ chmod +x ./external-editor-revived
 Execute the binary and you'll see something like (if you still see `terminated by signal SIGKILL (Forced quit)`, try starting the program once via right-click Open):
 ```
 Please create 'external_editor_revived.json' manifest file with the JSON below.
-Consult https://wiki.mozilla.org/WebExtensions/Native_Messaging for its location.
-Under macOS this is usually ~/Library/Mozilla/NativeMessagingHosts/external_editor_revived.json.
+Under macOS this is usually ~/Library/Mozilla/NativeMessagingHosts/external_editor_revived.json,
+or /Library/Application Support/Mozilla/NativeMessagingHosts/external_editor_revived.json for global visibility.
 
 {
   "name": "external_editor_revived",
