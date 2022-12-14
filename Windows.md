@@ -48,3 +48,7 @@ In Thunderbird, navigate to Add-ons and Themes -> Extensions, click on the wrenc
 - Command template: `C:/cygwin64/bin/mintty.exe --hold never --window normal --exec C:/cygwin64/bin/vim.exe /path/to/temp.eml`
 
 ![image](https://user-images.githubusercontent.com/4507647/177987567-beb074e9-53e7-45d6-bc34-3527c266d493.png)
+
+## PowerShell
+
+It was reported that using PowerShell and a terminal emulator, e.g. [Alacritty](https://github.com/alacritty/alacritty), could also work. See: https://github.com/Frederick888/external-editor-revived/discussions/78.
