@@ -72,6 +72,21 @@ Navigate to Account Settings -> Composition & Addressing, then uncheck Compose m
 
 For more details, see: http://kb.mozillazine.org/Plain_text_e-mail_-_Thunderbird#Completely_plain_email.
 
+## Customising Temporary Directory
+
+By default External Editor Revived places the temporary EML files in the [system temporary directory](https://doc.rust-lang.org/std/env/fn.temp_dir.html).
+
+Since v0.5.0, this can be changed in the extension's preferences.
+
+Note External Editor Revived does NOT create the directory or update its ACL. You have to create it beforehand and make sure it's writable. In case any further customisation is needed, you can create a wrapper then update the native manifest, e.g.
+
+```sh
+#!/usr/bin/env bash
+umask 0077
+mkdir -p "/path/to/temp"
+/path/to/external-editor-revived "$@"
+```
+
 ## Advanced usage
 
 - [Tmux and External Editor Revived](https://github.com/Frederick888/external-editor-revived/discussions/31)
