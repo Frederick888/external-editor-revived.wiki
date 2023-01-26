@@ -2,7 +2,7 @@
 
 Arch Linux: https://aur.archlinux.org/packages/external-editor-revived. Jump to [Configuration](#configuration).
 
-Others: Please read instructions below.
+Others: Please read the instructions below.
 
 ## Installing the MailExtension
 
@@ -45,4 +45,4 @@ External Editor Revived must be configured first, even if you'd like to use the 
 
 In Thunderbird, navigate to Add-ons and Themes -> Extensions, click on the wrench button of External Editor Revived, select your favourite editor and terminal then click on Apply.
 
-Alternatively you can also select Custom in the Editor drop-down menu and configure everything yourself. Note `/path/to/temp.eml` in template will be directly replaced by actual temporary file path so you must keep it intact.
+Alternatively you can also select Custom in the Editor drop-down menu and configure everything yourself. Note `/path/to/temp.eml` in template will be directly replaced by actual temporary file paths so you must keep it intact.
