@@ -12,7 +12,7 @@ Download the `external-editor-revived-vX.Y.Z.xpi` file and in Thunderbird, navig
 
 First you'll still need a UNIX shell and a terminal for most things to work.
 
-In this example we'll use [Cygwin](https://www.cygwin.com/). Cygwin ships a copy of Bash and [Mintty](https://mintty.github.io/) by default.
+In this example, we'll use [Cygwin](https://www.cygwin.com/). Cygwin ships a copy of Bash and [Mintty](https://mintty.github.io/) by default.
 
 After your Cygwin is all set, download `windows-latest-native-messaging-host-vX.Y.Z.zip` from [Releases](https://github.com/Frederick888/external-editor-revived/releases). Unzip it and in Mintty `chmod +x external-editor-revived`.
 
@@ -36,7 +36,7 @@ Save the JSON to somewhere you like, then open Registry Editor, navigate to `HKE
 
 ![image](https://user-images.githubusercontent.com/4507647/177987372-e68e7c1a-72f0-4148-9f0a-88cedda87ad3.png)
 
-(I only have access to a Japanese Windows box, where the Yen ￥ symbols you see are actually backslashes `\`. I can replace this if anyone's willing to contribute a screenshot from an English system.)
+(I only have the access to a Japanese Windows box, where the Yen ￥ symbols you see are actually backslashes `\`. I can replace this screenshot if anyone's willing to contribute one from an English system.)
 
 ## Configuration
 
