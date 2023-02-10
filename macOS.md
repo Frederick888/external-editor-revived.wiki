@@ -9,10 +9,10 @@ Download the `external-editor-revived-vX.Y.Z.xpi` file and in Thunderbird, navig
 
 ## Installing the Native Messaging Host
 
-Download `macos-latest-native-messaging-host-vX.Y.Z.zip` from [Releases](https://github.com/Frederick888/external-editor-revived/releases), then
+Download `macos-latest-universal-native-messaging-host-vX.Y.Z.zip` from [Releases](https://github.com/Frederick888/external-editor-revived/releases), then
 
 ```sh
-unzip ./macos-latest-native-messaging-host-vX.Y.Z.zip
+unzip ./macos-latest-universal-native-messaging-host-vX.Y.Z.zip
 xattr -c ./external-editor-revived
 chmod +x ./external-editor-revived
 ```
