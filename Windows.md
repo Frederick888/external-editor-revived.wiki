@@ -14,7 +14,7 @@ First you'll still need a UNIX shell and a terminal for most things to work.
 
 In this example, we'll use [Cygwin](https://www.cygwin.com/). Cygwin ships a copy of Bash and [Mintty](https://mintty.github.io/) by default.
 
-After your Cygwin is all set, download `windows-latest-native-messaging-host-vX.Y.Z.zip` from [Releases](https://github.com/Frederick888/external-editor-revived/releases). Unzip it and in Mintty `chmod +x external-editor-revived`.
+After your Cygwin is all set, download `windows-latest-msvc-native-messaging-host-vX.Y.Z.zip` from [Releases](https://github.com/Frederick888/external-editor-revived/releases). Unzip it and in Mintty `chmod +x external-editor-revived`.
 
 Execute the binary and you'll see something like:
 ```
