@@ -49,4 +49,4 @@ In Thunderbird, navigate to Add-ons and Themes -> Extensions, click on the wrenc
 
 Under macOS some terminals are quite tricky to invoke from command lines. If you'd like to use a TUI-based editor, I suggest you install [Kitty](https://github.com/kovidgoyal/kitty) or [Alacritty](https://github.com/alacritty/alacritty) from [Homebrew](https://brew.sh/). GUI-based editors such as [Neovide](https://github.com/neovide/neovide) should also work without too much hassle.
 
-Alternatively you can also select Custom in the Editor drop-down menu and configure everything yourself. Note `/path/to/temp.eml` in template will be directly replaced by actual temporary file paths so you must keep it intact.
+Alternatively you can also select Custom in the Editor drop-down menu and configure everything yourself. Note `/path/to/temp.eml` in the template will be directly replaced by actual temporary file paths so you must keep it intact.
