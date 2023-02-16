@@ -1,6 +1,6 @@
 # Installation
 
-Arch Linux: https://aur.archlinux.org/packages/external-editor-revived. Jump to [Configuration](#configuration).
+Arch Linux: https://aur.archlinux.org/packages/external-editor-revived. Restart Thunderbird and jump to [Configuration](#configuration).
 
 Others: Please read the instructions below.
 
