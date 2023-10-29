@@ -34,9 +34,9 @@ Consult https://wiki.mozilla.org/WebExtensions/Native_Messaging for its location
 
 Save the JSON to somewhere you like, then open Registry Editor, navigate to `HKEY_CURRENT_USER\Software\Mozilla\NativeMessagingHosts`, create a key called `external_editor_revived`, and set its default value to the JSON file's full path in the end.
 
-![image](https://user-images.githubusercontent.com/4507647/177987372-e68e7c1a-72f0-4148-9f0a-88cedda87ad3.png)
+![image](https://user-images.githubusercontent.com/542154/233305707-013d4901-a548-46ca-9aa1-cb1a84e57a7c.png)
 
-(I only have the access to a Japanese Windows box, where the Yen ￥ symbols you see are actually backslashes `\`. I can replace this screenshot if anyone's willing to contribute one from an English system.)
+(Kudos to @lorenzleutgeb for the screenshot.)
 
 ## Configuration
 
