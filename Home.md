@@ -77,14 +77,6 @@ If you use `X-ExtEditorR-Send-On-Exit: true` header in your email, External Edit
 
 (Previously called 'Send on Save'.)
 
-## Plain text emails
-
-For the best experience, configure Thunderbird to compose emails in plain text.
-
-Navigate to Account Settings -> Composition & Addressing, then uncheck Compose messages in HTML format. You need to do this for all accounts that you'd like to use External Editor Revived with.
-
-For more details, see: http://kb.mozillazine.org/Plain_text_e-mail_-_Thunderbird#Completely_plain_email.
-
 ## Meta headers
 
 `X-ExtEditorR` meta header allows having more than one `X-ExtEditorR-*` headers each line. External Editor Revived processes headers that come after an `X-ExtEditorR:` as if they had an `X-ExtEditorR-` prefix.
@@ -134,6 +126,14 @@ umask 0077
 mkdir -p "/path/to/temp"
 /path/to/external-editor-revived "$@"
 ```
+
+## Plain text emails
+
+For the best experience, configure Thunderbird to compose emails in plain text.
+
+Navigate to Account Settings -> Composition & Addressing, then uncheck Compose messages in HTML format. You need to do this for all accounts that you'd like to use External Editor Revived with.
+
+For more details, see: http://kb.mozillazine.org/Plain_text_e-mail_-_Thunderbird#Completely_plain_email.
 
 ## Advanced usage
 
