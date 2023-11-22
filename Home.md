@@ -16,7 +16,7 @@ Read platform-specific pages below for details.
 ## Editing emails
 
 External Editor Revived presents emails in a format similar to EML:
-```
+```eml
 Header1: foo
 Header2: bar
 
@@ -27,12 +27,25 @@ Body
 
 You can add or remove headers yourself. External Editor Revived recognises the following headers:
 
-- `From`
-- `To`
-- `Cc`
-- `Bcc`
-- `Reply-To`
-- `X-ExtEditorR-Send-On-Exit`
+| Name                                        | Options                                          | Note                                                                        |
+|---------------------------------------------|--------------------------------------------------|-----------------------------------------------------------------------------|
+| `From`                                      | N/A                                              |                                                                             |
+| `To`                                        | N/A                                              |                                                                             |
+| `Cc`                                        | N/A                                              |                                                                             |
+| `Bcc`                                       | N/A                                              |                                                                             |
+| `Reply-To`                                  | N/A                                              |                                                                             |
+| `X-ExtEditorR-Send-On-Exit`                 | `true` / `false`                                 | Introduced in v0.2.0. See [Send on Exit](#send-on-exit).                    |
+| `X-ExtEditorR`                              | N/A                                              | Introduced in v1.0.0. See [Meta Headers](#meta-headers).                    |
+| `X-ExtEditorR-Attach-vCard`                 | `true` / `false`                                 | Introduced in v1.0.0. See below regarding brackets.                         |
+| `X-ExtEditorR-Priority`                     | `lowest` / `low` / `normal` / `high` / `highest` | Introduced in v1.0.0.                                                       |
+| `X-ExtEditorR-Delivery-Format`              | `auto` / `plaintext` / `html` / `both`           | Introduced in v1.0.0. See below regarding brackets.                         |
+| `X-ExtEditorR-Return-Receipt`               | `true` / `false`                                 | Introduced in v1.0.0.                                                       |
+| `X-ExtEditorR-Delivery-Status-Notification` | `true` / `false`                                 | Introduced in v1.0.0.                                                       |
+| `X-ExtEditorR-DSN`                          | `true` / `false`                                 | Introduced in v1.0.0. Alias of `X-ExtEditorR-Delivery-Status-Notification`. |
+| `X-ExtEditorR-Allow-X-Headers`              | `true` / `false`                                 | Introduced in v1.0.0. See [Custom Headers](#custom-headers).                |
+| `X-ExtEditorR-Allow-Custom-Headers`         | `true` / `false`                                 | Introduced in v1.0.0. Alias of `X-ExtEditorR-Allow-X-Headers`.              |
+
+Some header values come with surrounding brackets, e.g. `X-ExtEditorR-Attach-vCard: [false]`. Such values are _ignored_ by External Editor Revived. You must remove the brackets to explicitly set the corresponding options.
 
 ## Toolbar buttons
 
@@ -72,7 +85,42 @@ Navigate to Account Settings -> Composition & Addressing, then uncheck Compose m
 
 For more details, see: http://kb.mozillazine.org/Plain_text_e-mail_-_Thunderbird#Completely_plain_email.
 
-## Customising Temporary Directory
+## Meta headers
+
+`X-ExtEditorR` meta header allows having more than one `X-ExtEditorR-*` headers each line. External Editor Revived processes headers that come after an `X-ExtEditorR:` as if they had an `X-ExtEditorR-` prefix.
+
+For example,
+```eml
+X-ExtEditorR: Return-Receipt: false  , Allow-X-Headers: false
+X-ExtEditorR: Send-On-Exit:   false
+```
+...is exactly the same as
+```eml
+X-ExtEditorR-Return-Receipt:  false
+X-ExtEditorR-Allow-X-Headers: false
+X-ExtEditorR-Send-On-Exit:    false
+```
+
+If you find `X-ExtEditorR` meta headers cleaner, you can also switch on the extension setting to present `X-ExtEditorR-*` headers with it by default.
+
+## Custom headers
+
+Set `X-ExtEditorR-Allow-X-Headers: true`, then add [`X-` headers](https://webextension-api.thunderbird.net/en/stable/compose.html#compose-customheader). You can also switch this on by default in the extension preferences.
+
+Note since `X-ExtEditorR` has already been taken by [Meta Headers](#meta-headers), to send a custom header whose name starts with `X-ExtEditorR`, you must add an additional `X-ExtEditorR-` prefix.
+
+For example,
+```eml
+X-ExtEditorR: Allow-X-Headers: true
+X-ExtEditorR: X-ExtEditorR: hello
+X-ExtEditorR-X-ExtEditorR-Greetings: hello
+X-Foo: bar
+
+This will send 3 custom headers: `X-ExtEditorR: hello`, `X-ExtEditorR-Greetings:
+hello`, and `X-Foo: bar`.
+```
+
+## Customising temporary directory
 
 By default External Editor Revived places the temporary EML files in the [system temporary directory](https://doc.rust-lang.org/std/env/fn.temp_dir.html).
 
