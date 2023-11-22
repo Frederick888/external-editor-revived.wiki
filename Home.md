@@ -178,5 +178,5 @@ Alternatively just restart Thunderbird.
 ![main window](https://user-images.githubusercontent.com/4507647/179195964-addc6280-454e-4f81-a0af-3975550cb8fe.png)
 ![composing window](https://user-images.githubusercontent.com/4507647/182628774-b08f30ea-4e76-4403-94d3-cefd181fe6f8.png)
 ![neovim](https://user-images.githubusercontent.com/4507647/209798848-95601ee0-3e23-4e30-ba14-a19de0551ed0.png)
-![settings](https://user-images.githubusercontent.com/4507647/214778116-e1bf02cf-f66e-4abf-9edc-b3457511db29.png)
+![settings](https://github.com/Frederick888/external-editor-revived/assets/4507647/31cb903f-19e8-4dc1-b9db-bb3305b15a84)
 ![shortcuts](https://user-images.githubusercontent.com/4507647/179193460-17f4546d-663b-414f-a36d-1e34b20ef4da.png)
