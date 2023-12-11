@@ -160,6 +160,12 @@ External Editor Revived uses a companion [native messaging](https://developer.mo
 - Display notifications to you (`notifications`): To notify users of warnings and errors
 - `storage`: To store configurations
 
+### There are too many `X-ExtEditorR-*` headers! What can I do?
+
+You can turn on [Meta Headers](#meta-headers) so that External Editor Revived renders two `X-ExtEditorR-*` headers per line.
+
+Further customisations can also be done using shell scripts or potentially [in your editor](https://github.com/Frederick888/external-editor-revived/issues/139#issuecomment-1842558078).
+
 ## Troubleshooting
 
 ### Where can I find logs?
@@ -173,12 +179,6 @@ You can also start Thunderbird with `thunderbird --jsconsole`, and it'll open Er
 You need to reload the extension for it to pick up the latest messaging host binary.
 
 Alternatively just restart Thunderbird.
-
-### There are too many `X-ExtEditorR-*` headers! What can I do?
-
-You can turn on [Meta Headers](#meta-headers) so that External Editor Revived renders two `X-ExtEditorR-*` headers per line.
-
-Further customisations can also be done using shell scripts or potentially [in your editor](https://github.com/Frederick888/external-editor-revived/issues/139#issuecomment-1842558078).
 
 # Screenshots
 ![main window](https://user-images.githubusercontent.com/4507647/179195964-addc6280-454e-4f81-a0af-3975550cb8fe.png)
