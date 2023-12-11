@@ -174,6 +174,12 @@ You need to reload the extension for it to pick up the latest messaging host bin
 
 Alternatively just restart Thunderbird.
 
+### There are too many `X-ExtEditorR-*` headers! What can I do?
+
+You can turn on [Meta Headers](#meta-headers) so that External Editor Revived renders two `X-ExtEditorR-*` headers per line.
+
+Further customisations can also be done using shell scripts or potentially [in your editor](https://github.com/Frederick888/external-editor-revived/issues/139#issuecomment-1842558078).
+
 # Screenshots
 ![main window](https://user-images.githubusercontent.com/4507647/179195964-addc6280-454e-4f81-a0af-3975550cb8fe.png)
 ![composing window](https://user-images.githubusercontent.com/4507647/182628774-b08f30ea-4e76-4403-94d3-cefd181fe6f8.png)
