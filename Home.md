@@ -79,7 +79,7 @@ If you use `X-ExtEditorR-Send-On-Exit: true` header in your email, External Edit
 
 ## Meta headers
 
-`X-ExtEditorR` meta header allows having more than one `X-ExtEditorR-*` headers each line. External Editor Revived processes headers that come after an `X-ExtEditorR:` as if they had an `X-ExtEditorR-` prefix.
+`X-ExtEditorR` meta header allows having more than one `X-ExtEditorR-*` header each line. External Editor Revived processes headers that come after an `X-ExtEditorR:` as if they had an `X-ExtEditorR-` prefix.
 
 For example,
 ```eml
