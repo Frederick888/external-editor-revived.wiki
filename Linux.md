@@ -39,6 +39,8 @@ mkdir -p "$HOME/.mozilla/native-messaging-hosts"
 ./external-editor-revived | tee "$HOME/.mozilla/native-messaging-hosts/external_editor_revived.json"
 ```
 
+***Note***: If you use any containerisation / sandboxing technology, such as flatpak, firejail, snap, bubblewrap, etc., please search in / post to [Discussions](/Frederick888/external-editor-revived/discussions) instead of filing an issue!
+
 ## Configuration
 
 External Editor Revived must be configured first, even if you'd like to use the default settings.
