@@ -1,5 +1,7 @@
 # Installation
 
+***Note***: If you use any containerisation / sandboxing technology, such as flatpak, firejail, snap, bubblewrap, etc., please search in / post to [Discussions](/Frederick888/external-editor-revived/discussions) instead of filing an issue!
+
 Arch Linux: https://aur.archlinux.org/packages/external-editor-revived. Restart Thunderbird and jump to [Configuration](#configuration).
 
 Others: Please read the instructions below.
@@ -38,8 +40,6 @@ It's usually `$HOME/.mozilla/native-messaging-hosts/external_editor_revived.json
 mkdir -p "$HOME/.mozilla/native-messaging-hosts"
 ./external-editor-revived | tee "$HOME/.mozilla/native-messaging-hosts/external_editor_revived.json"
 ```
-
-***Note***: If you use any containerisation / sandboxing technology, such as flatpak, firejail, snap, bubblewrap, etc., please search in / post to [Discussions](/Frederick888/external-editor-revived/discussions) instead of filing an issue!
 
 ## Configuration
 
