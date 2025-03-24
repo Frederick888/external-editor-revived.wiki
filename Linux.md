@@ -4,7 +4,7 @@
 
 Arch Linux: https://aur.archlinux.org/packages/external-editor-revived. Restart Thunderbird and jump to [Configuration](#configuration).
 
-Others: Please read the instructions below.
+Others: Please read the instructions below. (You can also try your luck in [Discussions](https://github.com/Frederick888/external-editor-revived/discussions).)
 
 ## Installing the MailExtension
 
