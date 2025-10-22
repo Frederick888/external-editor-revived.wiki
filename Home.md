@@ -97,7 +97,7 @@ If you find `X-ExtEditorR` meta headers cleaner, you can also switch on the exte
 
 ## Custom headers
 
-Set `X-ExtEditorR-Allow-X-Headers: true`, then add [`X-` headers](https://webextension-api.thunderbird.net/en/stable/compose.html#compose-customheader). You can also switch this on by default in the extension's preferences.
+Set `X-ExtEditorR-Allow-X-Headers: true`, then add [`X-` headers](https://webextension-api.thunderbird.net/en/mv3/compose.html#customheader). You can also switch this on by default in the extension's preferences.
 
 Note since `X-ExtEditorR` has already been taken by [Meta Headers](#meta-headers), to send a custom header whose name starts with `X-ExtEditorR`, you must add an additional `X-ExtEditorR-` prefix.
 
