@@ -156,7 +156,7 @@ External Editor Revived uses a companion [native messaging](https://developer.mo
 - See your mail accounts, their identities and their folders (`accountsRead`): To reply with correct identities
 - Read and modify your messages as you compose and send them (`compose`): To edit current email in composing window
 - Send composed email messages on your behalf (`compose.send`): To support Send-On-Exit
-- Read your email messages and mark or tag them (`messagesRead`): To reply to emails which needs messages IDs
+- Read your email messages and mark or tag them (`messagesRead`): To reply to emails which needs message IDs
 - Display notifications to you (`notifications`): To notify users of warnings and errors
 - `storage`: To store configurations
 
