@@ -12,13 +12,19 @@ Download the `external-editor-revived-vX.Y.Z.xpi` file and in Thunderbird, navig
 Download `macos-latest-universal-native-messaging-host-vX.Y.Z.zip` from [Releases](https://github.com/Frederick888/external-editor-revived/releases), then
 
 ```sh
-unzip ./macos-latest-universal-native-messaging-host-vX.Y.Z.zip
-xattr -c ./external-editor-revived
-chmod +x ./external-editor-revived
+$ unzip ./macos-latest-universal-native-messaging-host-vX.Y.Z.zip
+$ xattr -c ./external-editor-revived
+$ chmod +x ./external-editor-revived
+$ mv ./external-editor-revived ~/.local/bin/  # or /usr/local/bin/
 ```
 
-Execute the binary and you'll see something like (if you still see `terminated by signal SIGKILL (Forced quit)`, try starting the program once via right-click Open):
-```
+The binary will create its own manifest file. You can set it up with the
+commands below:
+
+```sh
+$ mkdir -p "$HOME/Library/Mozilla/NativeMessagingHosts"
+# If you see 'terminated by signal SIGKILL (Forced quit)', try starting the program once via right-click Open first
+$ external-editor-revived | tee "$HOME/Library/Mozilla/NativeMessagingHosts/external_editor_revived.json"
 Please create 'external_editor_revived.json' manifest file with the JSON below.
 Under macOS this is usually ~/Library/Mozilla/NativeMessagingHosts/external_editor_revived.json,
 or /Library/Application Support/Mozilla/NativeMessagingHosts/external_editor_revived.json for global visibility.
@@ -32,13 +38,6 @@ or /Library/Application Support/Mozilla/NativeMessagingHosts/external_editor_rev
     "external-editor-revived@tsundere.moe"
   ]
 }
-```
-
-It's usually `$HOME/Library/Mozilla/NativeMessagingHosts/external_editor_revived.json` so you can also do:
-
-```sh
-mkdir -p "$HOME/Library/Mozilla/NativeMessagingHosts"
-./external-editor-revived | tee "$HOME/Library/Mozilla/NativeMessagingHosts/external_editor_revived.json"
 ```
 
 ## Configuration

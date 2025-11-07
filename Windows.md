@@ -14,10 +14,13 @@ First you'll still need a UNIX shell and a terminal for most things to work.
 
 In this example, we'll use [Cygwin](https://www.cygwin.com/). Cygwin ships a copy of Bash and [Mintty](https://mintty.github.io/) by default.
 
-After your Cygwin is all set, download `windows-latest-msvc-native-messaging-host-vX.Y.Z.zip` from [Releases](https://github.com/Frederick888/external-editor-revived/releases). Unzip it and in Mintty `chmod +x external-editor-revived`.
+After your Cygwin is all set, download `windows-latest-msvc-native-messaging-host-vX.Y.Z.zip` from [Releases](https://github.com/Frederick888/external-editor-revived/releases). Unzip it and navigate to its location in Mintty.
 
-Execute the binary and you'll see something like:
-```
+The binary will create its own manifest file. You can simply do:
+
+```sh
+$ chmod +x ./external-editor-revived
+$ ./external-editor-revived | tee external_editor_revived.json
 Please create 'external_editor_revived.json' manifest file with the JSON below.
 Consult https://wiki.mozilla.org/WebExtensions/Native_Messaging for its location.
 
@@ -32,7 +35,7 @@ Consult https://wiki.mozilla.org/WebExtensions/Native_Messaging for its location
 }
 ```
 
-Save the JSON to somewhere you like, then open Registry Editor, navigate to `HKEY_CURRENT_USER\Software\Mozilla\NativeMessagingHosts`, create a key called `external_editor_revived`, and set its default value to the JSON file's full path in the end.
+Move `external_editor_revived.json` to somewhere you like, then open Registry Editor, navigate to `HKEY_CURRENT_USER\Software\Mozilla\NativeMessagingHosts`, create a key called `external_editor_revived`, and set its default value to the JSON file's full path in the end.
 
 ![image](https://user-images.githubusercontent.com/542154/233305707-013d4901-a548-46ca-9aa1-cb1a84e57a7c.png)
 

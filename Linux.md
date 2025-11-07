@@ -16,10 +16,20 @@ Download the `external-editor-revived-vX.Y.Z.xpi` file and in Thunderbird, navig
 
 ## Installing the Native Messaging Host
 
-Download `ubuntu-latest-gnu-native-messaging-host-vX.Y.Z.zip` (alternatively `ubuntu-latest-musl-native-messaging-host-vX.Y.Z.zip` if the GNU one doesn't work for you) from [Releases](https://github.com/Frederick888/external-editor-revived/releases). Unzip it and `chmod +x external-editor-revived`.
+Download `ubuntu-latest-gnu-native-messaging-host-vX.Y.Z.zip` (alternatively `ubuntu-latest-musl-native-messaging-host-vX.Y.Z.zip` if the GNU one doesn't work for you) from [Releases](https://github.com/Frederick888/external-editor-revived/releases), then
 
-Execute the binary and you'll see something like:
+```sh
+$ unzip ./ubuntu-latest-gnu-native-messaging-host-vX.Y.Z.zip
+$ chmod +x ./external-editor-revived
+$ mv ./external-editor-revived ~/.local/bin/  # or /usr/local/bin/
 ```
+
+The binary will create its own manifest file. You can set it up with the
+commands below:
+
+```sh
+$ mkdir -p "$HOME/.mozilla/native-messaging-hosts"
+$ external-editor-revived | tee "$HOME/.mozilla/native-messaging-hosts/external_editor_revived.json"
 Please create 'external_editor_revived.json' manifest file with the JSON below.
 Consult https://wiki.mozilla.org/WebExtensions/Native_Messaging for its location.
 
@@ -32,13 +42,6 @@ Consult https://wiki.mozilla.org/WebExtensions/Native_Messaging for its location
     "external-editor-revived@tsundere.moe"
   ]
 }
-```
-
-It's usually `$HOME/.mozilla/native-messaging-hosts/external_editor_revived.json` so you can also do:
-
-```sh
-mkdir -p "$HOME/.mozilla/native-messaging-hosts"
-./external-editor-revived | tee "$HOME/.mozilla/native-messaging-hosts/external_editor_revived.json"
 ```
 
 ## Configuration
