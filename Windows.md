@@ -48,7 +48,7 @@ External Editor Revived must be configured first, since the default settings don
 In Thunderbird, navigate to Add-ons and Themes -> Extensions, click on the wrench button of External Editor Revived, select Custom from the Editor drop-down menu, and then fill in with the following settings:
 
 - Shell: `C:\cygwin64\bin\bash.exe`
-- Command template: `C:/cygwin64/bin/mintty.exe --hold never --window normal --exec C:/cygwin64/bin/vim.exe /path/to/temp.eml`
+- Command template: `C:/cygwin64/bin/mintty.exe --hold never --window normal --exec C:/cygwin64/bin/vim.exe /path/to/temp.eml` (Note `/path/to/temp.eml` in the template will be directly replaced by actual temporary file paths so you must keep it intact.)
 
 ![image](https://user-images.githubusercontent.com/4507647/177987567-beb074e9-53e7-45d6-bc34-3527c266d493.png)
 
