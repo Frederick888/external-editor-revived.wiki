@@ -6,6 +6,8 @@ Arch Linux: https://aur.archlinux.org/packages/external-editor-revived. Restart 
 
 Others: Please read the instructions below. (You can also try your luck in [Discussions](https://github.com/Frederick888/external-editor-revived/discussions).)
 
+_Please post to [Discussions](https://github.com/Frederick888/external-editor-revived/discussions) if you've created a package! Thank you!_
+
 ## Installing the MailExtension
 
 External Editor Revived is available from https://addons.thunderbird.net/en-GB/thunderbird/addon/external-editor-revived/.
